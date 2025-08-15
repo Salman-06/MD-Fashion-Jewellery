@@ -1,6 +1,10 @@
+
+"use client"
+
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Gem, MapPin, BarChart, Users, Lightbulb } from 'lucide-react';
+import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Gem, MapPin, BarChart, Users, Lightbulb, Menu } from 'lucide-react';
 import Image from 'next/image';
 
 const features = [
@@ -49,6 +53,13 @@ const testimonials = [
   },
 ];
 
+const navLinks = [
+    { href: '#features', label: 'Features' },
+    { href: '#services', label: 'Services' },
+    { href: '#testimonials', label: 'Testimonials' },
+    { href: '#contact', label: 'Contact' },
+];
+
 export default function Home() {
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground">
@@ -58,12 +69,32 @@ export default function Home() {
             <h1 className="text-2xl font-bold text-primary">Acme Consulting</h1>
           </div>
           <nav className="hidden md:flex gap-6">
-            <a href="#features" className="text-foreground/60 hover:text-foreground">Features</a>
-            <a href="#services" className="text-foreground/60 hover:text-foreground">Services</a>
-            <a href="#testimonials" className="text-foreground/60 hover:text-foreground">Testimonials</a>
-            <a href="#contact" className="text-foreground/60 hover:text-foreground">Contact</a>
+            {navLinks.map(link => (
+                <a key={link.href} href={link.href} className="text-foreground/60 hover:text-foreground">{link.label}</a>
+            ))}
           </nav>
-          <Button>Get Started</Button>
+          <div className="flex items-center gap-4">
+            <Button className="hidden md:flex">Get Started</Button>
+            <Sheet>
+              <SheetTrigger asChild>
+                <Button variant="outline" size="icon" className="md:hidden">
+                  <Menu className="h-6 w-6" />
+                  <span className="sr-only">Open navigation menu</span>
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="left">
+                <div className="flex flex-col gap-6 pt-10">
+                    <h2 className="text-xl font-bold text-primary">Menu</h2>
+                    <nav className="flex flex-col gap-4">
+                        {navLinks.map(link => (
+                            <a key={link.href} href={link.href} className="text-lg font-medium text-foreground/80 hover:text-foreground">{link.label}</a>
+                        ))}
+                    </nav>
+                    <Button>Get Started</Button>
+                </div>
+              </SheetContent>
+            </Sheet>
+          </div>
         </div>
       </header>
 
@@ -158,7 +189,7 @@ export default function Home() {
               {testimonials.map((testimonial, index) => (
                 <Card key={index}>
                   <CardContent className="pt-6">
-                    <p className="italic">"{testimonial.quote}"</p>
+                    <p className="italic">{testimonial.quote}</p>
                     <p className="mt-4 font-semibold text-right">- {testimonial.author}</p>
                   </CardContent>
                 </Card>
