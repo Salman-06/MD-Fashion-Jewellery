@@ -1,13 +1,20 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
-import { Inter } from 'next/font/google';
+import { Playfair_Display, Raleway } from 'next/font/google';
 
-const inter = Inter({ subsets: ['latin'] });
+const playfair = Playfair_Display({
+  subsets: ['latin'],
+  variable: '--font-playfair',
+});
+const raleway = Raleway({
+  subsets: ['latin'],
+  variable: '--font-raleway',
+});
 
 export const metadata: Metadata = {
-  title: 'Acme Consulting',
-  description: 'Expert consulting services to grow your business.',
+  title: 'Tarnelle',
+  description: 'Exquisite Jewellery Collections',
 };
 
 export default function RootLayout({
@@ -16,8 +23,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={`${inter.className} antialiased`}>
+    <html lang="en" className="dark" suppressHydrationWarning>
+      <body
+        className={`${playfair.variable} ${raleway.variable} font-sans antialiased`}
+      >
         {children}
         <Toaster />
       </body>
