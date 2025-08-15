@@ -51,16 +51,21 @@ export default function Home() {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="py-20 md:py-32">
-          <div className="container text-center">
+        <section 
+          className="relative py-20 md:py-32 bg-cover bg-center" 
+          style={{backgroundImage: "url('https://placehold.co/1920x1080.png')"}}
+          data-ai-hint="jewelry ring"
+        >
+          <div className="absolute inset-0 bg-black/50" />
+          <div className="container relative text-center text-primary-foreground">
             <h2 className="text-4xl md:text-6xl font-extrabold tracking-tight">
               Unlock Your Business Potential
             </h2>
-            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+            <p className="mt-4 max-w-2xl mx-auto text-lg text-primary-foreground/80">
               We provide expert consulting services to help you navigate the complexities of the modern business landscape.
             </p>
             <div className="mt-8 flex justify-center gap-4">
-              <Button size="lg">Request a Consultation</Button>
+              <Button size="lg" variant="secondary">Request a Consultation</Button>
               <Button size="lg" variant="outline">Learn More</Button>
             </div>
           </div>
