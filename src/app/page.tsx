@@ -7,6 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu, Search, ShoppingBag, User } from 'lucide-react';
 import Image from 'next/image';
+import { Logo } from '@/components/icons';
 
 const navLinks = [
     { href: '#', label: 'SHOP' },
@@ -75,7 +76,10 @@ export default function Home() {
               </SheetTrigger>
               <SheetContent side="left" className="w-3/4 bg-background">
                 <div className="flex flex-col gap-8 pt-10">
-                    <a href="#" className="text-2xl font-bold font-serif text-primary">TARNELLE</a>
+                    <a href="#" className="text-2xl font-bold font-serif text-primary flex items-center gap-2">
+                      <Logo className="w-8 h-8"/>
+                      MD
+                    </a>
                     <nav className="flex flex-col gap-4">
                         {navLinks.map(link => (
                             <a key={link.href} href={link.href} className="text-lg font-medium text-foreground hover:text-primary">{link.label}</a>
@@ -86,7 +90,10 @@ export default function Home() {
             </Sheet>
           </div>
           <div className="hidden md:flex items-center justify-start flex-1">
-             <a href="#" className="text-3xl font-bold font-serif text-primary">TARNELLE</a>
+             <a href="#" className="text-3xl font-bold font-serif text-primary flex items-center gap-2">
+                <Logo className="w-10 h-10" />
+                MD
+              </a>
           </div>
 
           <nav className="hidden md:flex items-center justify-center gap-8 flex-1">
@@ -213,7 +220,7 @@ export default function Home() {
                 <div className="order-2 md:order-1">
                     <h2 className="font-serif text-4xl">Our Ethos</h2>
                     <p className="mt-4 text-muted-foreground leading-relaxed">
-                        At Tarnelle, we believe in creating more than just beautiful jewellery. We are committed to ethical sourcing, sustainable practices, and exceptional craftsmanship. Each piece is designed to be a modern heirloom, a testament to timeless style and conscious luxury.
+                        At MD Fashion Jewellery, we believe in creating more than just beautiful jewellery. We are committed to ethical sourcing, sustainable practices, and exceptional craftsmanship. Each piece is designed to be a modern heirloom, a testament to timeless style and conscious luxury.
                     </p>
                     <Button variant="outline" className="mt-8 rounded-none uppercase tracking-widest font-semibold">Read Our Story</Button>
                 </div>
@@ -310,7 +317,7 @@ export default function Home() {
             </div>
         </div>
         <div className="container text-center mt-12 text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Tarnelle. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} MD Fashion Jewellery. All rights reserved.</p>
         </div>
       </footer>
     </div>

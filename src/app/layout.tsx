@@ -13,7 +13,7 @@ const raleway = Raleway({
 });
 
 export const metadata: Metadata = {
-  title: 'Tarnelle',
+  title: 'MD Fashion Jewellery',
   description: 'Exquisite Jewellery Collections',
 };
 

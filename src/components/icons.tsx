@@ -16,7 +16,7 @@ export const Logo = (props: React.SVGProps<SVGSVGElement>) => (
       dominantBaseline="middle"
       textAnchor="middle"
       fontSize="48"
-      fontFamily="Belleza"
+      fontFamily="serif"
       dy=".1em"
       className="fill-primary"
     >
