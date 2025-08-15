@@ -50,9 +50,8 @@ const newInProducts = [
 ]
 
 const categories = [
-    { name: 'Rings', image: 'https://placehold.co/600x800.png', imageHint: 'stacked rings' },
-    { name: 'Earrings', image: 'https://placehold.co/600x800.png', imageHint: 'elegant earrings' },
-    { name: 'Necklaces', image: 'https://placehold.co/600x800.png', imageHint: 'layered necklaces' },
+    { name: 'Gold Jewellery', image: 'https://placehold.co/600x800.png', imageHint: 'gold jewellery' },
+    { name: 'Imitation Jewellery', image: 'https://placehold.co/600x800.png', imageHint: 'imitation jewellery' },
 ]
 
 const journalPosts = [
@@ -193,7 +192,7 @@ export default function Home() {
                 <div className="text-center mb-12">
                     <h2 className="text-4xl font-serif">Shop by Category</h2>
                 </div>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                     {categories.map(category => (
                         <div key={category.name} className="relative group overflow-hidden h-96">
                             <Image
