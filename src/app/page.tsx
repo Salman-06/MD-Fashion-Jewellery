@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 import { Input } from '@/components/ui/input';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
 import { Menu, Search, ShoppingBag, User } from 'lucide-react';
 import Image from 'next/image';
 import { Logo } from '@/components/icons';
@@ -18,46 +18,46 @@ const navLinks = [
 
 const newInProducts = [
   {
-    name: 'Aurelia Ring',
-    price: '$2,300',
-    image: 'https://placehold.co/400x500.png',
+    name: 'Sri Double heart Ring - 18K Gold Plated',
+    price: '749.00',
+    image: '/ring.webp',
     imageHint: 'gold ring'
   },
   {
-    name: 'Celeste Earrings',
-    price: '$1,850',
-    image: 'https://placehold.co/400x500.png',
+    name: 'Diva Twina Hoops - 18K Gold',
+    price: '1,299.00',
+    image: '/Diva_twina.webp',
     imageHint: 'diamond earrings'
   },
   {
-    name: 'Seraphina Necklace',
-    price: '$3,100',
-    image: 'https://placehold.co/400x500.png',
+    name: 'Elsa 4-Pcs Heart Magnetic Clover Necklace - 18K Gold',
+    price: '849.00',
+    image: '/Necklace 1.webp',
     imageHint: 'gold necklace'
   },
   {
-    name: 'Elara Bracelet',
-    price: '$1,500',
-    image: 'https://placehold.co/400x500.png',
+    name: 'Evil Eye Bracelet – 18K Gold',
+    price: '1,399.00',
+    image: '/EVIL_EYE-TAR-1.webp',
     imageHint: 'delicate bracelet'
   },
     {
-    name: 'Lyra Hoops',
-    price: '$950',
-    image: 'https://placehold.co/400x500.png',
+    name: 'Selene Heart Necklace - 18K Gold',
+    price: '849.00',
+    image: '/selene1.webp',
     imageHint: 'gold hoops'
   },
 ]
 
 const categories = [
-    { name: 'Gold Jewellery', image: 'https://placehold.co/600x800.png', imageHint: 'gold jewellery' },
-    { name: 'Imitation Jewellery', image: 'https://placehold.co/600x800.png', imageHint: 'imitation jewellery' },
+    { name: 'Gold Jewellery', image: 'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxHb2xkJTIwSmV3ZWxsZXJ5fGVufDB8fHx8MTc1NTI3NDg1NHww&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'gold jewellery' },
+    { name: 'Imitation Jewellery', image: 'https://images.unsplash.com/photo-1744196988043-78466f6ed98a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxJbWl0YXRpb24lMjBKZXdlbGxlcnl8ZW58MHx8fHwxNzU1Mjc0ODcwfDA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'imitation jewellery' },
 ]
 
 const journalPosts = [
-    { title: 'The Art of Layering: A Guide to Stacking Your Jewellery', image: 'https://placehold.co/600x400.png', imageHint: 'jewelry layering' },
-    { title: 'Behind the Craft: The Making of Our Signature Collection', image: 'https://placehold.co/600x400.png', imageHint: 'jewelry crafting' },
-    { title: 'How to Choose the Perfect Engagement Ring', image: 'https://placehold.co/600x400.png', imageHint: 'engagement ring' },
+    { title: 'The Art of Layering: A Guide to Stacking Your Jewellery', image: '/journal1.jpg', imageHint: 'jewelry layering' },
+    { title: 'Behind the Craft: The Making of Our Signature Collection', image: '/journal2.jpg', imageHint: 'jewelry crafting' },
+    { title: 'How to Choose the Perfect Engagement Ring', image: '/journal3.jpg', imageHint: 'engagement ring' },
 ]
 
 export default function Home() {
@@ -74,6 +74,9 @@ export default function Home() {
                 </Button>
               </SheetTrigger>
               <SheetContent side="left" className="w-3/4 bg-background">
+                <SheetHeader className="sr-only">
+                  <SheetTitle>Mobile Menu</SheetTitle>
+                </SheetHeader>
                 <div className="flex flex-col gap-8 pt-10">
                     <a href="#" className="text-2xl font-bold font-serif text-primary flex items-center gap-2">
                       <Logo className="w-8 h-8"/>
@@ -122,7 +125,7 @@ export default function Home() {
         {/* Hero Section */}
         <section className="relative h-[80vh] w-full">
             <Image
-                src="https://placehold.co/1800x1000.png"
+                src="https://images.unsplash.com/photo-1611652022417-a5211920745c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxKZXdlbGxlcnl8ZW58MHx8fHwxNzU1Mjc2MTkzfDA&ixlib=rb-4.1.0&q=80&w=1080"
                 alt="Woman wearing elegant jewelry"
                 layout="fill"
                 objectFit="cover"
@@ -225,7 +228,7 @@ export default function Home() {
                 </div>
                 <div className="order-1 md:order-2">
                     <Image
-                        src="https://placehold.co/800x600.png"
+                        src="/hero.jpg"
                         alt="Jewellery design process"
                         width={800}
                         height={600}
