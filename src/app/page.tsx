@@ -10,10 +10,10 @@ import Image from 'next/image';
 import { Logo } from '@/components/icons';
 
 const navLinks = [
-    { href: '#', label: 'SHOP' },
-    { href: '#', label: 'OUR STORY' },
-    { href: '#', label: 'JOURNAL' },
-    { href: '#', label: 'CONTACT' },
+    { href: '#shop', label: 'SHOP' },
+    { href: '#story', label: 'OUR STORY' },
+    { href: '#journal', label: 'JOURNAL' },
+    { href: '#contact', label: 'CONTACT' },
 ];
 
 const newInProducts = [
@@ -82,7 +82,7 @@ export default function Home() {
                     </a>
                     <nav className="flex flex-col gap-4">
                         {navLinks.map(link => (
-                            <a key={link.href} href={link.href} className="text-lg font-medium text-foreground hover:text-primary">{link.label}</a>
+                            <a key={link.label} href={link.href} className="text-lg font-medium text-foreground hover:text-primary">{link.label}</a>
                         ))}
                     </nav>
                 </div>
@@ -98,7 +98,7 @@ export default function Home() {
 
           <nav className="hidden md:flex items-center justify-center gap-8 flex-1">
             {navLinks.map(link => (
-                <a key={link.href} href={link.href} className="text-sm font-medium uppercase tracking-wider text-foreground/80 hover:text-foreground">{link.label}</a>
+                <a key={link.label} href={link.href} className="text-sm font-medium uppercase tracking-wider text-foreground/80 hover:text-foreground">{link.label}</a>
             ))}
           </nav>
 
@@ -188,7 +188,7 @@ export default function Home() {
         </section>
         
         {/* Category Section */}
-        <section className="py-20 bg-secondary/30">
+        <section id="shop" className="py-20 bg-secondary/30">
             <div className="container">
                 <div className="text-center mb-12">
                     <h2 className="text-4xl font-serif">Shop by Category</h2>
@@ -215,7 +215,7 @@ export default function Home() {
         </section>
 
         {/* Ethos Section */}
-        <section className="py-20">
+        <section id="story" className="py-20">
             <div className="container grid md:grid-cols-2 gap-16 items-center">
                 <div className="order-2 md:order-1">
                     <h2 className="font-serif text-4xl">Our Ethos</h2>
@@ -238,7 +238,7 @@ export default function Home() {
         </section>
         
         {/* Journal Section */}
-        <section className="py-20 bg-secondary/30">
+        <section id="journal" className="py-20 bg-secondary/30">
           <div className="container">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-serif">From the Journal</h2>
@@ -265,7 +265,7 @@ export default function Home() {
         </section>
 
         {/* Newsletter Section */}
-        <section className="py-20">
+        <section id="contact" className="py-20">
           <div className="container text-center max-w-2xl mx-auto">
             <h2 className="text-4xl font-serif">Join The Club</h2>
             <p className="mt-4 text-muted-foreground">
