@@ -26,14 +26,14 @@ const services = [
         icon: <Gem className="h-10 w-10 text-primary" />,
         title: 'Gold Jewellery',
         description: 'Exquisite designs in pure gold, crafted to perfection for every occasion.',
-        image: 'https://placehold.co/600x400.png',
+        image: 'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxHb2xkJTIwSmV3ZWxsZXJ5fGVufDB8fHx8MTc1NTI3NDg1NHww&ixlib=rb-4.1.0&q=80&w=1080',
         imageHint: 'gold necklace'
     },
     {
         icon: <Gem className="h-10 w-10 text-primary" />,
         title: 'Imitation Jewellery',
         description: 'High-quality, affordable and stylish imitation jewellery for the modern look.',
-        image: 'https://placehold.co/600x400.png',
+        image: 'https://images.unsplash.com/photo-1744196988043-78466f6ed98a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxJbWl0YXRpb24lMjBKZXdlbGxlcnl8ZW58MHx8fHwxNzU1Mjc0ODcwfDA&ixlib=rb-4.1.0&q=80&w=1080',
         imageHint: 'fashion earring'
     },
 ]
