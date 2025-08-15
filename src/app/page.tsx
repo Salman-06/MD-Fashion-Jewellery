@@ -71,7 +71,7 @@ export default function Home() {
         {/* Hero Section */}
         <section 
           className="relative py-20 md:py-32 bg-cover bg-center" 
-          style={{backgroundImage: "url('https://placehold.co/1920x1080.png')"}}
+          style={{backgroundImage: "url('https://images.unsplash.com/photo-1599352431227-82a472099194?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqd2VscnklMjByaW5nfGVufDB8fHx8MTc1NTI3NTExOXww&ixlib=rb-4.1.0&q=80&w=1080')"}}
           data-ai-hint="jewelry ring"
         >
           <div className="absolute inset-0 bg-black/50" />
