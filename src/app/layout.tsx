@@ -1,15 +1,17 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
-import { Playfair_Display, Raleway } from 'next/font/google';
+import { Belleza, Alegreya } from 'next/font/google';
 
-const playfair = Playfair_Display({
+const belleza = Belleza({
   subsets: ['latin'],
-  variable: '--font-playfair',
+  weight: '400',
+  variable: '--font-belleza',
 });
-const raleway = Raleway({
+
+const alegreya = Alegreya({
   subsets: ['latin'],
-  variable: '--font-raleway',
+  variable: '--font-alegreya',
 });
 
 export const metadata: Metadata = {
@@ -25,7 +27,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
       <body
-        className={`${playfair.variable} ${raleway.variable} font-sans antialiased`}
+        className={`${belleza.variable} ${alegreya.variable} font-sans antialiased`}
       >
         {children}
         <Toaster />

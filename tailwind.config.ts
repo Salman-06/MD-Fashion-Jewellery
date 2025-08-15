@@ -19,8 +19,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ["var(--font-raleway)", ...fontFamily.sans],
-        serif: ["var(--font-playfair)", ...fontFamily.serif],
+        sans: ["var(--font-alegreya)", ...fontFamily.sans],
+        serif: ["var(--font-belleza)", ...fontFamily.serif],
       },
       colors: {
         border: "hsl(var(--border))",
