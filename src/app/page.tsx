@@ -33,13 +33,13 @@ const collections = [
     { 
       name: 'Imitation Jewellery',
       description: 'Trendy and budget-friendly pieces designed for everyday wear and parties. Affordable doesn’t mean ordinary—our imitation jewellery stands out with premium finishing.',
-      image: 'https://images.unsplash.com/photo-1619681348931-12e60177babc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYXNoaW9uJTIwZWFycmluZ3xlbnwwfHx8fDE3NTUzMzgyODZ8MA&ixlib=rb-4.1.0&q=80&w=1080',
+      image: '/Imitation Jewellery.jpg',
       imageHint: 'fashion earring'
     },
     { 
       name: 'Bridal & Antique Collection',
       description: 'Grand, ornamental jewellery crafted for your big day. From temple-style antique sets to statement bridal chokers, we ensure you sparkle with grace.',
-      image: 'https://images.unsplash.com/photo-1704342641468-ed84869227a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxicmlkYWwlMjBqZXdlbHJ5fGVufDB8fHx8MTc1NTMzODI4Nnww&ixlib=rb-4.1.0&q=80&w=1080', 
+      image: '/aboutus.jpg', 
       imageHint: 'bridal jewelry'
     },
     { 
