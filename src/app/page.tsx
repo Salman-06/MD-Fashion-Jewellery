@@ -27,25 +27,25 @@ const collections = [
     { 
       name: 'Gold Jewellery',
       description: 'Fine 22k and 18k handcrafted jewellery perfect for weddings, family occasions, and gifting. Discover bangles, necklaces, earrings, chains, and more.',
-      image: 'https://images.unsplash.com/photo-1613498510372-8901cad084a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxnb2xkJTIwbmVja2xhY2V8ZW58MHx8fHwxNzU1Mjk1ODI3fDA&ixlib=rb-4.1.0&q=80&w=1080', 
+      image: 'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnb2xkJTIwbmVja2xhY2V8ZW58MHx8fHwxNzU1Mjk1ODI3fDA&ixlib=rb-4.1.0&q=80&w=1080', 
       imageHint: 'gold necklace'
     },
     { 
       name: 'Imitation Jewellery',
       description: 'Trendy and budget-friendly pieces designed for everyday wear and parties. Affordable doesn’t mean ordinary—our imitation jewellery stands out with premium finishing.',
-      image: 'https://images.unsplash.com/photo-1624095149543-25c24ef2cafb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmYXNoaW9uJTIwZWFycmluZ3xlbnwwfHx8fDE3NTUzMzgyODZ8MA&ixlib=rb-4.1.0&q=80&w=1080', 
+      image: 'https://images.unsplash.com/photo-1622654392582-c51338f80aaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmYXNoaW9uJTIwZWFycmluZ3xlbnwwfHx8fDE3NTUzMzgyODZ8MA&ixlib=rb-4.1.0&q=80&w=1080', 
       imageHint: 'fashion earring'
     },
     { 
       name: 'Bridal & Antique Collection',
       description: 'Grand, ornamental jewellery crafted for your big day. From temple-style antique sets to statement bridal chokers, we ensure you sparkle with grace.',
-      image: 'https://images.unsplash.com/photo-1704136404616-0fe61c322633?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxicmlkYWwlMjBqZXdlbHJ5fGVufDB8fHx8MTc1NTMzODI4Nnww&ixlib=rb-4.1.0&q=80&w=1080', 
+      image: 'https://images.unsplash.com/photo-1704342641468-ed84869227a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxicmlkYWwlMjBqZXdlbHJ5fGVufDB8fHx8MTc1NTMzODI4Nnww&ixlib=rb-4.1.0&q=80&w=1080', 
       imageHint: 'bridal jewelry'
     },
     { 
       name: 'Rental Jewellery',
       description: 'Why buy when you can rent? Our bridal jewellery rental service allows you to look stunning without overspending. Flexible packages for weddings, engagements, and events.',
-      image: 'https://images.unsplash.com/photo-1689070901068-a7cae2bbc36f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqZXdlbHJ5JTIwcmVudGFsfGVufDB8fHx8MTc1NTMzODI4Nnww&ixlib=rb-4.1.0&q=80&w=1080', 
+      image: 'https://images.unsplash.com/photo-1647849208531-65544855dd46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxqZXdlbHJ5JTIwcmVudGFsfGVufDB8fHx8MTc1NTMzODI4Nnww&ixlib=rb-4.1.0&q=80&w=1080', 
       imageHint: 'jewelry rental'
     },
 ]
@@ -74,7 +74,7 @@ export default function Home() {
               </SheetTrigger>
               <SheetContent side="left" className="w-3/4 bg-background">
                 <SheetHeader>
-                  <SheetTitle>Mobile Menu</SheetTitle>
+                  <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
                 </SheetHeader>
                 <div className="flex flex-col gap-8 pt-10">
                     <Link href="/" className="text-2xl font-bold font-serif text-primary flex items-center gap-2">
@@ -120,7 +120,7 @@ export default function Home() {
         {/* Hero Section */}
         <section className="relative h-[80vh] w-full">
             <Image
-                src="https://images.unsplash.com/photo-1721807644561-9efcabee5c42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWxlZ2FudCUyMGpld2VscnklMjBjb2xsZWN0aW9ufGVufDB8fHx8MTc1NTMzODI4Nnww&ixlib=rb-4.1.0&q=80&w=1080"
+                src="https://images.unsplash.com/photo-1697925493572-a8da651b0c12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxlbGVnYW50JTIwamV3ZWxyeSUyMGNvbGxlY3Rpb258ZW58MHx8fHwxNzU1MzM4Mjg2fDA&ixlib=rb-4.1.0&q=80&w=1080"
                 alt="Elegant jewelry collection"
                 layout="fill"
                 objectFit="cover"
@@ -158,7 +158,7 @@ export default function Home() {
             </div>
             <div>
                 <Image
-                    src="https://images.unsplash.com/photo-1666932520914-72d4c1689bad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHdlYXJpbmclMjBqZXdlbHJ5fGVufDB8fHx8MTc1NTMzODI4Nnww&ixlib=rb-4.1.0&q=80&w=1080"
+                    src="https://images.unsplash.com/photo-1666932520912-f221217e9e24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHdlYXJpbmclMjBqZXdlbHJ5fGVufDB8fHx8MTc1NTMzODI4Nnww&ixlib=rb-4.1.0&q=80&w=1080"
                     alt="Woman wearing elegant jewellery"
                     width={800}
                     height={1000}
