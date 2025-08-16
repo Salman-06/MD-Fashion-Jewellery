@@ -1,63 +1,62 @@
 "use client"
 
 import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
-import { Input } from '@/components/ui/input';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, Search, ShoppingBag, User } from 'lucide-react';
+import { CheckCircle, MapPin, Menu, Phone, Quote, ShoppingBag, Star, User, Clock } from 'lucide-react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { Logo } from '@/components/icons';
 
 const navLinks = [
-    { href: '#shop', label: 'SHOP' },
-    { href: '#story', label: 'OUR STORY' },
-    { href: '#journal', label: 'JOURNAL' },
-    { href: '#contact', label: 'CONTACT' },
+    { href: '#collections', label: 'Collections' },
+    { href: '/about', label: 'About Us' },
+    { href: '#testimonials', label: 'Testimonials' },
+    { href: '#contact', label: 'Contact' },
 ];
 
-const newInProducts = [
-  {
-    name: 'Sri Double heart Ring - 18K Gold Plated',
-    price: '749.00',
-    image: '/ring.webp',
-    imageHint: 'gold ring'
-  },
-  {
-    name: 'Diva Twina Hoops - 18K Gold',
-    price: '1,299.00',
-    image: '/Diva_twina.webp',
-    imageHint: 'diamond earrings'
-  },
-  {
-    name: 'Elsa 4-Pcs Heart Magnetic Clover Necklace - 18K Gold',
-    price: '849.00',
-    image: '/Necklace 1.webp',
-    imageHint: 'gold necklace'
-  },
-  {
-    name: 'Evil Eye Bracelet – 18K Gold',
-    price: '1,399.00',
-    image: '/EVIL_EYE-TAR-1.webp',
-    imageHint: 'delicate bracelet'
-  },
-    {
-    name: 'Selene Heart Necklace - 18K Gold',
-    price: '849.00',
-    image: '/selene1.webp',
-    imageHint: 'gold hoops'
-  },
+const whyChooseUs = [
+  { text: 'Trusted in Coimbatore – Serving our community with love and trust.' },
+  { text: 'Unique Designs – Blend of tradition and modern fashion.' },
+  { text: 'Affordable Options – From daily wear imitation to premium gold.' },
+  { text: 'Jewellery Rentals – Bridal & festive jewellery available on rent.' },
 ]
 
-const categories = [
-    { name: 'Gold Jewellery', image: 'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxHb2xkJTIwSmV3ZWxsZXJ5fGVufDB8fHx8MTc1NTI3NDg1NHww&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'gold jewellery' },
-    { name: 'Imitation Jewellery', image: 'https://images.unsplash.com/photo-1744196988043-78466f6ed98a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxJbWl0YXRpb24lMjBKZXdlbGxlcnl8ZW58MHx8fHwxNzU1Mjc0ODcwfDA&ixlib=rb-4.1.0&q=80&w=1080', imageHint: 'imitation jewellery' },
+const collections = [
+    { 
+      name: 'Gold Jewellery',
+      description: 'Fine 22k and 18k handcrafted jewellery perfect for weddings, family occasions, and gifting. Discover bangles, necklaces, earrings, chains, and more.',
+      image: 'https://images.unsplash.com/photo-1611652022417-a52117e99c8d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D', 
+      imageHint: 'gold necklace'
+    },
+    { 
+      name: 'Imitation Jewellery',
+      description: 'Trendy and budget-friendly pieces designed for everyday wear and parties. Affordable doesn’t mean ordinary—our imitation jewellery stands out with premium finishing.',
+      image: 'https://images.unsplash.com/photo-1617038220319-276d3cfab638?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D', 
+      imageHint: 'fashion earring'
+    },
+    { 
+      name: 'Bridal & Antique Collection',
+      description: 'Grand, ornamental jewellery crafted for your big day. From temple-style antique sets to statement bridal chokers, we ensure you sparkle with grace.',
+      image: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D', 
+      imageHint: 'bridal jewelry'
+    },
+    { 
+      name: 'Rental Jewellery',
+      description: 'Why buy when you can rent? Our bridal jewellery rental service allows you to look stunning without overspending. Flexible packages for weddings, engagements, and events.',
+      image: 'https://images.unsplash.com/photo-1588444650733-d072978d3564?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D', 
+      imageHint: 'jewelry rental'
+    },
 ]
 
-const journalPosts = [
-    { title: 'The Art of Layering: A Guide to Stacking Your Jewellery', image: '/journal1.jpg', imageHint: 'jewelry layering' },
-    { title: 'Behind the Craft: The Making of Our Signature Collection', image: '/journal2.jpg', imageHint: 'jewelry crafting' },
-    { title: 'How to Choose the Perfect Engagement Ring', image: '/journal3.jpg', imageHint: 'engagement ring' },
+const testimonials = [
+  { text: 'Excellent variety at reasonable prices. My go-to place for festive jewellery.' },
+  { text: 'Rented bridal jewellery for my wedding – amazing designs, hassle-free service!' },
+  { text: 'They always have unique designs you won’t find anywhere else in Coimbatore.' },
+  { text: 'Great collection at reasonable prices. The bridal rental option was a lifesaver for our family wedding.'},
+  { text: 'Unique antique jewellery that added charm to my engagement look.' },
+  { text: 'The staff are friendly and help you pick the perfect design.' }
 ]
 
 export default function Home() {
@@ -66,7 +65,7 @@ export default function Home() {
       <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container flex h-20 items-center justify-between px-4 md:px-6">
           <div className="flex items-center md:hidden">
-            <Sheet>
+             <Sheet>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
                   <Menu className="h-6 w-6" />
@@ -74,17 +73,17 @@ export default function Home() {
                 </Button>
               </SheetTrigger>
               <SheetContent side="left" className="w-3/4 bg-background">
-                <SheetHeader className="sr-only">
-                  <SheetTitle>Mobile Menu</SheetTitle>
+                <SheetHeader>
+                  <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
                 </SheetHeader>
                 <div className="flex flex-col gap-8 pt-10">
-                    <a href="#" className="text-2xl font-bold font-serif text-primary flex items-center gap-2">
+                    <Link href="/" className="text-2xl font-bold font-serif text-primary flex items-center gap-2">
                       <Logo className="w-8 h-8"/>
                       MD
-                    </a>
+                    </Link>
                     <nav className="flex flex-col gap-4">
                         {navLinks.map(link => (
-                            <a key={link.label} href={link.href} className="text-lg font-medium text-foreground hover:text-primary">{link.label}</a>
+                            <Link key={link.label} href={link.href} className="text-lg font-medium text-foreground hover:text-primary">{link.label}</Link>
                         ))}
                     </nav>
                 </div>
@@ -92,23 +91,19 @@ export default function Home() {
             </Sheet>
           </div>
           <div className="hidden md:flex items-center justify-start flex-1">
-             <a href="#" className="text-3xl font-bold font-serif text-primary flex items-center gap-2">
+             <Link href="/" className="text-3xl font-bold font-serif text-primary flex items-center gap-2">
                 <Logo className="w-10 h-10" />
-                MD
-              </a>
+                MD Fashion Jewellery
+              </Link>
           </div>
 
           <nav className="hidden md:flex items-center justify-center gap-8 flex-1">
             {navLinks.map(link => (
-                <a key={link.label} href={link.href} className="text-sm font-medium uppercase tracking-wider text-foreground/80 hover:text-foreground">{link.label}</a>
+                <Link key={link.label} href={link.href} className="text-sm font-medium uppercase tracking-wider text-foreground/80 hover:text-foreground">{link.label}</Link>
             ))}
           </nav>
 
           <div className="flex items-center justify-end gap-4 flex-1">
-            <Button variant="ghost" size="icon" className="hidden md:inline-flex">
-              <Search className="h-5 w-5" />
-              <span className="sr-only">Search</span>
-            </Button>
             <Button variant="ghost" size="icon">
               <User className="h-5 w-5" />
               <span className="sr-only">Account</span>
@@ -125,59 +120,99 @@ export default function Home() {
         {/* Hero Section */}
         <section className="relative h-[80vh] w-full">
             <Image
-                src="https://images.unsplash.com/photo-1611652022417-a5211920745c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxKZXdlbGxlcnl8ZW58MHx8fHwxNzU1Mjc2MTkzfDA&ixlib=rb-4.1.0&q=80&w=1080"
-                alt="Woman wearing elegant jewelry"
+                src="https://images.unsplash.com/photo-1631931413024-38ed4229d10d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Elegant jewelry collection"
                 layout="fill"
                 objectFit="cover"
                 className="z-0"
-                data-ai-hint="elegant jewelry model"
+                data-ai-hint="elegant jewelry collection"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-            <div className="relative z-10 flex h-full flex-col items-center justify-end pb-20 text-center text-white">
-                <h1 className="font-serif text-5xl md:text-7xl font-bold leading-tight">Modern Heirlooms</h1>
-                <p className="mt-4 max-w-xl text-lg text-foreground/80">Crafted for today, treasured forever. Discover our collection of timeless jewellery.</p>
-                <Button size="lg" className="mt-8 bg-primary text-primary-foreground hover:bg-primary/90 rounded-none uppercase tracking-widest font-semibold">Shop Now</Button>
-            </div>
-        </section>
-
-        {/* As Seen In */}
-        <section className="py-12 bg-secondary/50">
-            <div className="container">
-                <div className="flex justify-around items-center gap-8 opacity-60">
-                    <p className="font-serif text-2xl">VOGUE</p>
-                    <p className="font-serif text-2xl">Harper's BAZAAR</p>
-                    <p className="font-serif text-2xl">ELLE</p>
-                    <p className="font-serif text-2xl">GQ</p>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-black/20" />
+            <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-white px-4">
+                <h1 className="font-serif text-4xl md:text-6xl font-bold leading-tight">✨ MD Fashion Jewellery – Where Elegance Meets Tradition</h1>
+                <p className="mt-4 max-w-2xl text-lg text-foreground/80">Discover a world of exquisite gold and imitation jewellery in the heart of Saravanampatti, Coimbatore. From timeless bridal collections to everyday elegance, we craft designs that celebrate you.</p>
+                <div className="mt-8 flex flex-col sm:flex-row gap-4">
+                  <Button size="lg" asChild className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-none uppercase tracking-widest font-semibold">
+                    <Link href="#collections">Explore Collections</Link>
+                  </Button>
+                  <Button size="lg" variant="outline" asChild className="rounded-none uppercase tracking-widest font-semibold border-white text-white hover:bg-white hover:text-black">
+                     <Link href="#contact">Visit Our Store</Link>
+                  </Button>
                 </div>
             </div>
         </section>
 
-
-        {/* New In Section */}
-        <section className="py-20">
+        {/* Why Choose Us Section */}
+        <section className="py-20 bg-secondary/30">
           <div className="container">
             <div className="text-center mb-12">
-              <h2 className="text-4xl font-serif">New In</h2>
-              <p className="text-muted-foreground mt-2">Explore our latest arrivals.</p>
+              <h2 className="text-4xl font-serif">Why Choose MD Fashion Jewellery?</h2>
             </div>
-            <Carousel opts={{ align: "start", loop: true }} className="w-full">
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+              {whyChooseUs.map((item, index) => (
+                <div key={index} className="flex items-start gap-4">
+                  <CheckCircle className="w-6 h-6 text-primary mt-1 shrink-0" />
+                  <p className="text-muted-foreground">{item.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+        
+        {/* Collections Section */}
+        <section id="collections" className="py-20">
+            <div className="container">
+                <div className="text-center mb-12">
+                    <h2 className="text-4xl font-serif">Our Collections</h2>
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    {collections.map(item => (
+                        <Card key={item.name} className="overflow-hidden group">
+                          <div className="relative h-80">
+                            <Image
+                                src={item.image}
+                                alt={item.name}
+                                layout="fill"
+                                objectFit="cover"
+                                className="transition-transform duration-500 group-hover:scale-105"
+                                data-ai-hint={item.imageHint}
+                            />
+                            <div className="absolute inset-0 bg-black/20" />
+                          </div>
+                          <CardHeader>
+                            <CardTitle className="font-serif text-2xl">{item.name}</CardTitle>
+                          </CardHeader>
+                          <CardContent>
+                              <p className="text-muted-foreground mb-4">{item.description}</p>
+                              <Button variant="outline" className="rounded-none uppercase tracking-widest font-semibold">Enquire Now</Button>
+                          </CardContent>
+                        </Card>
+                    ))}
+                </div>
+            </div>
+        </section>
+
+        {/* Testimonials Section */}
+        <section id="testimonials" className="py-20 bg-secondary/30">
+          <div className="container">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-serif">What Our Customers Say</h2>
+            </div>
+            <Carousel opts={{ align: "start", loop: true }} className="w-full max-w-4xl mx-auto">
               <CarouselContent>
-                {newInProducts.map((product, index) => (
-                  <CarouselItem key={index} className="md:basis-1/3 lg:basis-1/4">
-                    <div className="p-1">
-                      <Card className="bg-transparent border-0 shadow-none text-center">
-                        <CardContent className="p-0">
-                          <Image
-                            src={product.image}
-                            alt={product.name}
-                            width={400}
-                            height={500}
-                            className="w-full h-auto object-cover"
-                            data-ai-hint={product.imageHint}
-                          />
-                          <h3 className="mt-4 text-lg font-semibold">{product.name}</h3>
-                          <p className="text-muted-foreground">{product.price}</p>
+                {testimonials.map((testimonial, index) => (
+                  <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                    <div className="p-4 h-full">
+                      <Card className="bg-background h-full flex flex-col justify-between">
+                        <CardContent className="pt-6">
+                           <Quote className="w-8 h-8 text-primary mb-4" />
+                           <p className="text-muted-foreground mb-4">{testimonial.text}</p>
                         </CardContent>
+                         <CardHeader className="pt-0">
+                            <div className="flex items-center">
+                              {[...Array(5)].map((_, i) => <Star key={i} className="w-5 h-5 fill-primary text-primary" />)}
+                            </div>
+                        </CardHeader>
                       </Card>
                     </div>
                   </CarouselItem>
@@ -188,95 +223,47 @@ export default function Home() {
             </Carousel>
           </div>
         </section>
-        
-        {/* Category Section */}
-        <section id="shop" className="py-20 bg-secondary/30">
-            <div className="container">
-                <div className="text-center mb-12">
-                    <h2 className="text-4xl font-serif">Shop by Category</h2>
-                </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    {categories.map(category => (
-                        <div key={category.name} className="relative group overflow-hidden h-96">
-                            <Image
-                                src={category.image}
-                                alt={category.name}
-                                layout="fill"
-                                objectFit="cover"
-                                className="transition-transform duration-500 group-hover:scale-105"
-                                data-ai-hint={category.imageHint}
-                            />
-                            <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
-                                <h3 className="font-serif text-3xl text-white">{category.name}</h3>
-                            </div>
-                            <a href="#" className="absolute inset-0" aria-label={`Shop ${category.name}`}></a>
-                        </div>
-                    ))}
-                </div>
-            </div>
-        </section>
 
-        {/* Ethos Section */}
-        <section id="story" className="py-20">
-            <div className="container grid md:grid-cols-2 gap-16 items-center">
-                <div className="order-2 md:order-1">
-                    <h2 className="font-serif text-4xl">Our Ethos</h2>
-                    <p className="mt-4 text-muted-foreground leading-relaxed">
-                        At MD Fashion Jewellery, we believe in creating more than just beautiful jewellery. We are committed to ethical sourcing, sustainable practices, and exceptional craftsmanship. Each piece is designed to be a modern heirloom, a testament to timeless style and conscious luxury.
-                    </p>
-                    <Button variant="outline" className="mt-8 rounded-none uppercase tracking-widest font-semibold">Read Our Story</Button>
-                </div>
-                <div className="order-1 md:order-2">
-                    <Image
-                        src="/hero.jpg"
-                        alt="Jewellery design process"
-                        width={800}
-                        height={600}
-                        className="w-full h-auto object-cover"
-                        data-ai-hint="jewelry workshop"
-                    />
-                </div>
-            </div>
-        </section>
-        
-        {/* Journal Section */}
-        <section id="journal" className="py-20 bg-secondary/30">
-          <div className="container">
-            <div className="text-center mb-12">
-              <h2 className="text-4xl font-serif">From the Journal</h2>
-            </div>
-            <div className="grid md:grid-cols-3 gap-8">
-              {journalPosts.map((post, index) => (
-                <Card key={index} className="bg-transparent border-0 shadow-none">
-                  <CardContent className="p-0">
-                    <Image
-                        src={post.image}
-                        alt={post.title}
-                        width={600}
-                        height={400}
-                        className="w-full h-auto object-cover"
-                        data-ai-hint={post.imageHint}
-                    />
-                    <h3 className="mt-4 text-lg font-semibold">{post.title}</h3>
-                    <a href="#" className="text-sm text-primary uppercase tracking-wider font-semibold mt-2 inline-block">Read More</a>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Newsletter Section */}
+        {/* Visit Us Section */}
         <section id="contact" className="py-20">
-          <div className="container text-center max-w-2xl mx-auto">
-            <h2 className="text-4xl font-serif">Join The Club</h2>
-            <p className="mt-4 text-muted-foreground">
-              Subscribe for exclusive access to new collections, special events, and insider-only sales.
-            </p>
-            <form className="mt-8 flex gap-4">
-              <Input type="email" placeholder="Your email address" className="bg-secondary/50 border-border rounded-none h-12" />
-              <Button type="submit" className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-none h-12 uppercase tracking-widest font-semibold">Subscribe</Button>
-            </form>
+          <div className="container grid md:grid-cols-2 gap-16 items-center">
+             <div>
+                <h2 className="text-4xl font-serif mb-8">Visit Us</h2>
+                <div className="space-y-6">
+                  <div className="flex items-start gap-4">
+                    <MapPin className="w-6 h-6 text-primary mt-1 shrink-0" />
+                    <div>
+                      <h3 className="font-semibold text-lg">Store Address</h3>
+                      <p className="text-muted-foreground">MD Fashion Jewellery<br/>No. 5, R. P. Jaya Paradise, Chitra Nagar, Near Aryas Hotel, Amman Kovil Street, Saravanampatti, Coimbatore – 641035</p>
+                    </div>
+                  </div>
+                   <div className="flex items-start gap-4">
+                    <Phone className="w-6 h-6 text-primary mt-1 shrink-0" />
+                    <div>
+                      <h3 className="font-semibold text-lg">Contact Numbers</h3>
+                      <p className="text-muted-foreground">Call / WhatsApp: +91 99447 21243</p>
+                    </div>
+                  </div>
+                   <div className="flex items-start gap-4">
+                    <Clock className="w-6 h-6 text-primary mt-1 shrink-0" />
+                    <div>
+                      <h3 className="font-semibold text-lg">Store Hours</h3>
+                      <p className="text-muted-foreground">Open Daily – 10:00 AM to 8:00 PM</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="h-96 w-full rounded-lg overflow-hidden">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3915.603847387222!2d76.99584687574735!3d11.068945854619438!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba8f7e7a2a5b6dd%3A0x685c88c729e97e8e!2sMD%20Fashion%20Jewellery!5e0!3m2!1sen!2sin!4v1700030541278!5m2!1sen!2sin"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen={true}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
           </div>
         </section>
 
@@ -285,28 +272,29 @@ export default function Home() {
       <footer className="w-full border-t border-border/40 py-16 bg-secondary/30">
         <div className="container grid grid-cols-2 md:grid-cols-4 gap-8">
             <div>
-                <h3 className="font-semibold text-lg mb-4">HELP</h3>
+                <h3 className="font-semibold text-lg mb-4">SHOP</h3>
                 <ul className="space-y-2 text-muted-foreground">
-                    <li><a href="#" className="hover:text-foreground">FAQ</a></li>
-                    <li><a href="#" className="hover:text-foreground">Shipping</a></li>
-                    <li><a href="#" className="hover:text-foreground">Returns & Exchanges</a></li>
-                    <li><a href="#" className="hover:text-foreground">Contact Us</a></li>
+                    <li><Link href="#collections" className="hover:text-foreground">Gold Jewellery</Link></li>
+                    <li><Link href="#collections" className="hover:text-foreground">Imitation Jewellery</Link></li>
+                    <li><Link href="#collections" className="hover:text-foreground">Bridal Collection</Link></li>
+                    <li><Link href="#collections" className="hover:text-foreground">Jewellery Rentals</Link></li>
                 </ul>
             </div>
             <div>
                 <h3 className="font-semibold text-lg mb-4">COMPANY</h3>
                 <ul className="space-y-2 text-muted-foreground">
-                    <li><a href="#" className="hover:text-foreground">Our Story</a></li>
-                    <li><a href="#" className="hover:text-foreground">Journal</a></li>
-                    <li><a href="#" className="hover:text-foreground">Careers</a></li>
-                    <li><a href="#" className="hover:text-foreground">Stockists</a></li>
+                    <li><Link href="/about" className="hover:text-foreground">About Us</Link></li>
+                    <li><Link href="#testimonials" className="hover:text-foreground">Testimonials</Link></li>
+                    <li><Link href="#" className="hover:text-foreground">Careers</Link></li>
                 </ul>
             </div>
             <div>
-                <h3 className="font-semibold text-lg mb-4">LEGAL</h3>
+                <h3 className="font-semibold text-lg mb-4">HELP</h3>
                 <ul className="space-y-2 text-muted-foreground">
-                    <li><a href="#" className="hover:text-foreground">Privacy Policy</a></li>
-                    <li><a href="#" className="hover:text-foreground">Terms of Service</a></li>
+                    <li><Link href="#" className="hover:text-foreground">FAQ</Link></li>
+                    <li><Link href="#" className="hover:text-foreground">Contact Us</Link></li>
+                     <li><Link href="#" className="hover:text-foreground">Privacy Policy</Link></li>
+                    <li><Link href="#" className="hover:text-foreground">Terms of Service</Link></li>
                 </ul>
             </div>
              <div>
