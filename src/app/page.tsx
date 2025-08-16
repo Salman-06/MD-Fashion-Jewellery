@@ -144,17 +144,27 @@ export default function Home() {
 
         {/* Why Choose Us Section */}
         <section className="py-20 bg-secondary/30">
-          <div className="container">
-            <div className="text-center mb-12">
-              <h2 className="text-4xl font-serif">Why Choose MD Fashion Jewellery?</h2>
+          <div className="container grid md:grid-cols-2 gap-16 items-center">
+            <div>
+              <h2 className="text-4xl font-serif mb-8">Why Choose MD Fashion Jewellery?</h2>
+              <div className="grid grid-cols-1 gap-6">
+                {whyChooseUs.map((item, index) => (
+                  <div key={index} className="flex items-start gap-4">
+                    <CheckCircle className="w-6 h-6 text-primary mt-1 shrink-0" />
+                    <p className="text-muted-foreground">{item.text}</p>
+                  </div>
+                ))}
+              </div>
             </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {whyChooseUs.map((item, index) => (
-                <div key={index} className="flex items-start gap-4">
-                  <CheckCircle className="w-6 h-6 text-primary mt-1 shrink-0" />
-                  <p className="text-muted-foreground">{item.text}</p>
-                </div>
-              ))}
+            <div>
+                <Image
+                    src="https://images.unsplash.com/photo-1584487290693-3b27b8564036?q=80&w=1968&auto=format&fit=crop"
+                    alt="Woman wearing elegant jewellery"
+                    width={800}
+                    height={1000}
+                    className="w-full h-auto object-cover rounded-lg"
+                    data-ai-hint="woman wearing jewelry"
+                />
             </div>
           </div>
         </section>
@@ -165,7 +175,7 @@ export default function Home() {
                 <div className="text-center mb-12">
                     <h2 className="text-4xl font-serif">Our Collections</h2>
                 </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                     {collections.map(item => (
                         <Card key={item.name} className="overflow-hidden group">
                           <div className="relative h-80">
@@ -183,8 +193,8 @@ export default function Home() {
                             <CardTitle className="font-serif text-2xl">{item.name}</CardTitle>
                           </CardHeader>
                           <CardContent>
-                              <p className="text-muted-foreground mb-4">{item.description}</p>
-                              <Button variant="outline" className="rounded-none uppercase tracking-widest font-semibold">Enquire Now</Button>
+                              <p className="text-muted-foreground mb-4 text-sm leading-relaxed">{item.description}</p>
+                              <Button variant="outline" className="rounded-none uppercase tracking-widest font-semibold text-xs">Enquire Now</Button>
                           </CardContent>
                         </Card>
                     ))}
@@ -292,7 +302,7 @@ export default function Home() {
                 <h3 className="font-semibold text-lg mb-4">HELP</h3>
                 <ul className="space-y-2 text-muted-foreground">
                     <li><Link href="#" className="hover:text-foreground">FAQ</Link></li>
-                    <li><Link href="#" className="hover:text-foreground">Contact Us</Link></li>
+                    <li><Link href="#contact" className="hover:text-foreground">Contact Us</Link></li>
                      <li><Link href="#" className="hover:text-foreground">Privacy Policy</Link></li>
                     <li><Link href="#" className="hover:text-foreground">Terms of Service</Link></li>
                 </ul>
@@ -313,3 +323,5 @@ export default function Home() {
     </div>
   );
 }
+
+    

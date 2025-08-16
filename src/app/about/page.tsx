@@ -72,8 +72,16 @@ export default function AboutPage() {
       </header>
 
       <main className="flex-1">
-        <section className="py-20 bg-secondary/20">
-            <div className="container text-center">
+        <section className="py-20 bg-secondary/20 relative">
+             <Image
+                src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=2070&auto=format&fit=crop"
+                alt="About Us Background"
+                layout="fill"
+                objectFit="cover"
+                className="z-0 opacity-20"
+                data-ai-hint="jewelry display"
+             />
+            <div className="container text-center relative z-10">
                 <h1 className="text-5xl font-serif font-bold">About Us</h1>
                 <p className="mt-4 max-w-2xl mx-auto text-muted-foreground">Learn about our journey, values, and commitment to bringing you the finest jewellery in Coimbatore.</p>
             </div>
@@ -89,7 +97,7 @@ export default function AboutPage() {
                 </div>
                 <div>
                     <Image
-                        src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1974&auto=format&fit=crop"
+                        src="https://images.unsplash.com/photo-1611955459349-357904730d52?q=80&w=1974&auto=format&fit=crop"
                         alt="Jewellery workshop"
                         width={800}
                         height={600}
@@ -130,7 +138,7 @@ export default function AboutPage() {
             <div className="container grid md:grid-cols-2 gap-16 items-center">
                  <div className="order-2 md:order-1">
                     <Image
-                        src="https://images.unsplash.com/photo-1611652022417-a52117e99c8d?q=80&w=2070&auto=format&fit=crop"
+                        src="https://images.unsplash.com/photo-1620912189836-154a905a9645?q=80&w=2070&auto=format&fit=crop"
                         alt="Close-up of a necklace"
                         width={800}
                         height={600}
@@ -198,3 +206,5 @@ export default function AboutPage() {
     </div>
   );
 }
+
+    
