@@ -97,7 +97,7 @@ export default function AboutPage() {
                 </div>
                 <div>
                     <Image
-                        src="https://images.unsplash.com/photo-1611955459349-357904730d52?q=80&w=1974&auto=format&fit=crop"
+                        src="https://images.unsplash.com/photo-1659682699444-9ebad278fbd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMXx8SmV3ZWxsZXJ5JTIwd29ya3Nob3AlMjB8ZW58MHx8fHwxNzU1MzM4NDI1fDA&ixlib=rb-4.1.0&q=80&w=1080"
                         alt="Jewellery workshop"
                         width={800}
                         height={600}
@@ -138,7 +138,7 @@ export default function AboutPage() {
             <div className="container grid md:grid-cols-2 gap-16 items-center">
                  <div className="order-2 md:order-1">
                     <Image
-                        src="https://images.unsplash.com/photo-1620912189836-154a905a9645?q=80&w=2070&auto=format&fit=crop"
+                        src="https://images.unsplash.com/photo-1635767798638-3e25273a8236?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxOZWNrbGFjZSUyMHxlbnwwfHx8fDE3NTUzMzg0NjB8MA&ixlib=rb-4.1.0&q=80&w=1080"
                         alt="Close-up of a necklace"
                         width={800}
                         height={600}
@@ -206,5 +206,7 @@ export default function AboutPage() {
     </div>
   );
 }
+
+    
 
     
