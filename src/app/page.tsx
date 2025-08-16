@@ -33,7 +33,7 @@ const collections = [
     { 
       name: 'Imitation Jewellery',
       description: 'Trendy and budget-friendly pieces designed for everyday wear and parties. Affordable doesn’t mean ordinary—our imitation jewellery stands out with premium finishing.',
-      image: 'https://images.unsplash.com/photo-1619681348931-12e60177babc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYXNoaW9uJTIwZWFycmluZ3xlbnwwfHx8fDE3NTUzMzgyODZ8MA&ixlib=rb-4.1.0&q=80&w=1080', 
+      image: 'https://images.unsplash.com/photo-1619681348931-12e60177babc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYXNoaW9uJTIwZWFycmluZ3xlbnwwfHx8fDE3NTUzMzgyODZ8MA&ixlib=rb-4.1.0&q=80&w=1080',
       imageHint: 'fashion earring'
     },
     { 
